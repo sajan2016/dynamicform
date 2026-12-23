@@ -14,7 +14,7 @@ function App() {
   return (
     <Provider>
       <AppThemeProvider>
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '') || '/'}>
           <Routes>
             <Route element={<AppShell />}>
               <Route path={paths.home} element={<HomePage />} />

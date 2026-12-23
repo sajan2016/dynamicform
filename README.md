@@ -8,8 +8,11 @@ Client-only Dynamic Issue Form portfolio demo. Issue state lives in Jotai. Forms
 npm install
 npm run dev
 npm run build
+npm run prod
 npm run lint
 ```
+
+The app is served under `/dynamicform/`. Local dev is `http://localhost:5173/dynamicform/`. Production (`npm run prod`) listens on port `3001`.
 
 ## Current status
 
